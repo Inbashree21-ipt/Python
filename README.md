@@ -38,7 +38,7 @@ class Playlist:
             return
         new_node.next = temp.next
         temp.next = new_node
-        print("'{song}' inserted at position {position}.")
+        print(f"'{song}' inserted at position {position}.")
     def delete_song(self, song):
         curr = self.head
         prev = None
